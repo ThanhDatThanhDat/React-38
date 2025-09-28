@@ -1,0 +1,18 @@
+{
+  "books": [
+    {
+      "id": 2,
+      "title": "Chiếc lá cuối cùng",
+      "author": "Thach Lam 2",
+      "year": 2023,
+      "category": "Danh muc 2"
+    },
+    {
+      "id": 3,
+      "title": "Lão Hạc",
+      "author": "Thach Lam 3",
+      "year": 2024,
+      "category": "Danh muc 3"
+    }
+  ]
+}
